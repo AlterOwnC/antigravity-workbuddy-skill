@@ -1,0 +1,16 @@
+{
+  "name": "antigravity-workbuddy-skill",
+  "version": "1.0.0",
+  "description": "Antigravity Skill & Windows/macOS CDP + MCP Bridge for WorkBuddy AI (International) and WorkBuddy (China)",
+  "type": "module",
+  "main": "scripts/mcp-server.mjs",
+  "scripts": {
+    "mcp": "node scripts/mcp-server.mjs",
+    "status": "node scripts/cli.mjs status"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  }
+}
